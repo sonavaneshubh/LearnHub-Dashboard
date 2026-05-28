@@ -51,8 +51,7 @@ npm run dev
 ```
 
 ## Deployment
-
-Deploy on Vercel. Add the same environment variables in your project settings. No additional configuration is needed.
+https://learn-hub-dashboard.vercel.app/
 
 ## Animation Choices
 
